@@ -22,9 +22,9 @@ export function EnrollmentButton({ courseId }: { courseId: string }) {
         return;
       } */
       
-      if (result.status === "success") {
+      if (result?.status === "success") {
         toast.success(result.message);
-      } else if (result.status === "error") {
+      } else if (result?.status === "error") {
         toast.error(result.message);
       }
     });
