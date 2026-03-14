@@ -4,6 +4,7 @@ import type { NextConfig } from "next";
 import { PrismaPlugin } from "@prisma/nextjs-monorepo-workaround-plugin";
 
 const nextConfig: NextConfig = {
+  turbopack: {},
   images: {
     remotePatterns: [
       {
@@ -13,8 +14,9 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-  turbopack: {},
+  
 
 };
 
 export default nextConfig;
+ 
