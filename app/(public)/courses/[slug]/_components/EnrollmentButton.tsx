@@ -19,14 +19,14 @@ export function EnrollmentButton({ courseId }: { courseId: string }) {
      /*  if (error) {
         toast.error("An unexpected error occurred. Please try again.");
         return;
-      } */
+      } */ 
       
           if (result?.status === "success") {
             toast.success(result.message);
           } else if (result?.status === "error") {
             toast.error(result.message);
           }
-          
+
     });
   }
 
